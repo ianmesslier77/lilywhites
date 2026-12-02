@@ -1,0 +1,6 @@
+{
+  "name": "Lilywhites Milk",
+  "description": "Artisanal daily fresh single-origin milk, low-temperature pasteurized at dawn and delivered in reusable glass bottles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
