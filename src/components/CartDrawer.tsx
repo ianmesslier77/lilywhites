@@ -84,6 +84,16 @@ export function CartDrawer({
     }
   }, [items.length, step]);
 
+  // Always reopen on the bag step, even if the drawer was closed
+  // from the WhatsApp preview (or with the Escape key / backdrop).
+  useEffect(() => {
+    if (!isOpen) {
+      setStep('bag');
+      setConfirmedSnapshot(null);
+      setCopied(false);
+    }
+  }, [isOpen]);
+
   if (!isOpen) {
     return null;
   }
@@ -203,8 +213,7 @@ export function CartDrawer({
               </h2>
               {step === 'bag' && summary.itemCount > 0 && (
                 <p className="text-xs text-[#455F88] tabular-nums">
-                  {summary.itemCount} {summary.itemCount === 1 ? 'item' : 'items'} scheduled for dawn
-                  drop
+                  {summary.itemCount} {summary.itemCount === 1 ? 'item' : 'items'} scheduled for dawn drop
                 </p>
               )}
               {step === 'whatsapp-preview' && (

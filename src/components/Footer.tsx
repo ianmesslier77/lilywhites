@@ -87,7 +87,14 @@ export function Footer({ onSelectCatalogCategory, onOpenCart }: FooterProps) {
               </div>
               <div>
                 <dt className="inline text-[#455F88]">Creamery Desk: </dt>
-                <dd className="inline font-medium text-[#16386B]">hello@lilywhitesmilk.com</dd>
+                <dd className="inline font-medium text-[#16386B]">
+                  <a
+                    href="mailto:hello@lilywhitesmilk.com"
+                    className="hover:underline underline-offset-4"
+                  >
+                    hello@lilywhitesmilk.com
+                  </a>
+                </dd>
               </div>
             </dl>
             <div className="pt-2">
