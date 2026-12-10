@@ -27,6 +27,11 @@
     overflow-x: hidden;
   }
 
+  /* Keep anchored sections clear of the sticky header (72px + breathing room) */
+  section[id] {
+    scroll-margin-top: 88px;
+  }
+
   h1, h2, h3, h4 {
     font-family: var(--font-display);
   }

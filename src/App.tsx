@@ -71,6 +71,10 @@ export default function App() {
   };
 
   const handleJumpToCatalog = () => {
+    // A generic jump to the catalog (Order / Browse buttons) should
+    // always show the full catalog, not a filter left over from
+    // an earlier nav or footer click.
+    setActiveFilter('all');
     const el = document.getElementById('catalog');
     if (el) {
       el.scrollIntoView({ behavior: 'smooth' });
